@@ -1,0 +1,4246 @@
+# train
+barack	PERSON
+obama	PERSON
+was	O
+born	O
+in	O
+hawaii	LOCATION
+
+google	ORGANIZATION
+is	O
+based	O
+in	O
+mountain	LOCATION
+view	LOCATION
+
+habib	ORGANIZATION
+bank	ORGANIZATION
+hired	O
+elon	PERSON
+musk	PERSON
+in	O
+gwadar	LOCATION
+
+tesla	ORGANIZATION
+is	O
+based	O
+in	O
+karachi	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+travelled	O
+to	O
+hyderabad	LOCATION
+with	O
+malala	PERSON
+yousafzai	PERSON
+
+shahid	PERSON
+afridi	PERSON
+and	O
+javed	PERSON
+iqbal	PERSON
+met	O
+in	O
+tokyo	LOCATION
+
+nestle	ORGANIZATION
+announced	O
+profits	O
+in	O
+toronto	LOCATION
+
+ayesha	PERSON
+omar	PERSON
+moved	O
+from	O
+lahore	LOCATION
+to	O
+berlin	LOCATION
+
+systems	ORGANIZATION
+limited	ORGANIZATION
+announced	O
+profits	O
+in	O
+sialkot	LOCATION
+
+yesterday	O
+mahira	PERSON
+khan	PERSON
+arrived	O
+in	O
+london	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+travelled	O
+to	O
+hyderabad	LOCATION
+with	O
+arfa	PERSON
+karim	PERSON
+
+atif	PERSON
+aslam	PERSON
+said	O
+that	O
+comsats	ORGANIZATION
+will	O
+grow	O
+
+yesterday	O
+arfa	PERSON
+karim	PERSON
+arrived	O
+in	O
+berlin	LOCATION
+
+barack	PERSON
+obama	PERSON
+studied	O
+at	O
+apple	ORGANIZATION
+
+sundar	PERSON
+pichai	PERSON
+visited	O
+gilgit	LOCATION
+last	O
+year	O
+
+samsung	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+sialkot	LOCATION
+
+meta	ORGANIZATION
+is	O
+based	O
+in	O
+riyadh	LOCATION
+
+sundar	PERSON
+pichai	PERSON
+called	O
+shahid	PERSON
+afridi	PERSON
+from	O
+swat	LOCATION
+
+the	O
+weather	O
+in	O
+tokyo	LOCATION
+is	O
+pleasant	O
+today	O
+
+javed	PERSON
+iqbal	PERSON
+said	O
+that	O
+google	ORGANIZATION
+will	O
+grow	O
+
+elon	PERSON
+musk	PERSON
+visited	O
+faisalabad	LOCATION
+last	O
+year	O
+
+yesterday	O
+atif	PERSON
+aslam	PERSON
+arrived	O
+in	O
+hunza	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+works	O
+at	O
+meta	ORGANIZATION
+
+tesla	ORGANIZATION
+is	O
+based	O
+in	O
+hawaii	LOCATION
+
+lionel	PERSON
+messi	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+meta	ORGANIZATION
+
+elon	PERSON
+musk	PERSON
+travelled	O
+to	O
+mountain	LOCATION
+view	LOCATION
+with	O
+barack	PERSON
+obama	PERSON
+
+satya	PERSON
+nadella	PERSON
+met	O
+the	O
+team	O
+of	O
+tesla	ORGANIZATION
+
+mahira	PERSON
+khan	PERSON
+visited	O
+hyderabad	LOCATION
+last	O
+year	O
+
+javed	PERSON
+iqbal	PERSON
+studied	O
+at	O
+netflix	ORGANIZATION
+
+students	O
+from	O
+pia	ORGANIZATION
+visited	O
+gwadar	LOCATION
+
+punjab	ORGANIZATION
+university	ORGANIZATION
+is	O
+based	O
+in	O
+london	LOCATION
+
+tesla	ORGANIZATION
+is	O
+based	O
+in	O
+skardu	LOCATION
+
+angela	PERSON
+merkel	PERSON
+called	O
+elon	PERSON
+musk	PERSON
+from	O
+karachi	LOCATION
+
+students	O
+from	O
+comsats	ORGANIZATION
+visited	O
+swat	LOCATION
+
+careem	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+mountain	LOCATION
+view	LOCATION
+
+habib	ORGANIZATION
+bank	ORGANIZATION
+announced	O
+profits	O
+in	O
+gwadar	LOCATION
+
+ayesha	PERSON
+omar	PERSON
+gave	O
+a	O
+speech	O
+in	O
+karachi	LOCATION
+
+nusrat	PERSON
+fateh	PERSON
+visited	O
+london	LOCATION
+last	O
+year	O
+
+habib	ORGANIZATION
+bank	ORGANIZATION
+announced	O
+profits	O
+in	O
+hawaii	LOCATION
+
+satya	PERSON
+nadella	PERSON
+travelled	O
+to	O
+swat	LOCATION
+with	O
+ayesha	PERSON
+omar	PERSON
+
+world	ORGANIZATION
+bank	ORGANIZATION
+hired	O
+angela	PERSON
+merkel	PERSON
+in	O
+karachi	LOCATION
+
+jack	PERSON
+ma	PERSON
+and	O
+barack	PERSON
+obama	PERSON
+met	O
+in	O
+london	LOCATION
+
+many	O
+people	O
+from	O
+hyderabad	LOCATION
+work	O
+for	O
+samsung	ORGANIZATION
+
+many	O
+people	O
+from	O
+mountain	LOCATION
+view	LOCATION
+work	O
+for	O
+amazon	ORGANIZATION
+
+malala	PERSON
+yousafzai	PERSON
+moved	O
+from	O
+lahore	LOCATION
+to	O
+istanbul	LOCATION
+
+students	O
+from	O
+tesla	ORGANIZATION
+visited	O
+dubai	LOCATION
+
+world	ORGANIZATION
+bank	ORGANIZATION
+announced	O
+profits	O
+in	O
+swat	LOCATION
+
+the	O
+weather	O
+in	O
+faisalabad	LOCATION
+is	O
+pleasant	O
+today	O
+
+hina	PERSON
+rabbani	PERSON
+and	O
+angela	PERSON
+merkel	PERSON
+met	O
+in	O
+sialkot	LOCATION
+
+the	O
+weather	O
+in	O
+hyderabad	LOCATION
+is	O
+pleasant	O
+today	O
+
+nusrat	PERSON
+fateh	PERSON
+was	O
+born	O
+in	O
+berlin	LOCATION
+
+arfa	PERSON
+karim	PERSON
+called	O
+lionel	PERSON
+messi	PERSON
+from	O
+lahore	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+studied	O
+at	O
+nestle	ORGANIZATION
+
+ali	PERSON
+zafar	PERSON
+called	O
+satya	PERSON
+nadella	PERSON
+from	O
+mountain	LOCATION
+view	LOCATION
+
+ali	PERSON
+zafar	PERSON
+lives	O
+in	O
+sialkot	LOCATION
+
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+announced	O
+profits	O
+in	O
+gwadar	LOCATION
+
+the	O
+head	O
+office	O
+of	O
+lums	ORGANIZATION
+is	O
+in	O
+karachi	LOCATION
+
+lionel	PERSON
+messi	PERSON
+called	O
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+from	O
+toronto	LOCATION
+
+jack	PERSON
+ma	PERSON
+travelled	O
+to	O
+faisalabad	LOCATION
+with	O
+barack	PERSON
+obama	PERSON
+
+comsats	ORGANIZATION
+is	O
+based	O
+in	O
+murree	LOCATION
+
+jazz	ORGANIZATION
+hired	O
+shahid	PERSON
+afridi	PERSON
+in	O
+sialkot	LOCATION
+
+jack	PERSON
+ma	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+lums	ORGANIZATION
+
+many	O
+people	O
+from	O
+riyadh	LOCATION
+work	O
+for	O
+google	ORGANIZATION
+
+satya	PERSON
+nadella	PERSON
+lives	O
+in	O
+murree	LOCATION
+
+elon	PERSON
+musk	PERSON
+was	O
+born	O
+in	O
+hawaii	LOCATION
+
+barack	PERSON
+obama	PERSON
+called	O
+ayesha	PERSON
+omar	PERSON
+from	O
+faisalabad	LOCATION
+
+elon	PERSON
+musk	PERSON
+visited	O
+skardu	LOCATION
+last	O
+year	O
+
+elon	PERSON
+musk	PERSON
+said	O
+that	O
+netflix	ORGANIZATION
+will	O
+grow	O
+
+lionel	PERSON
+messi	PERSON
+moved	O
+from	O
+skardu	LOCATION
+to	O
+istanbul	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+lives	O
+in	O
+hawaii	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+moved	O
+from	O
+skardu	LOCATION
+to	O
+karachi	LOCATION
+
+ayesha	PERSON
+omar	PERSON
+and	O
+ahmed	PERSON
+ali	PERSON
+met	O
+in	O
+skardu	LOCATION
+
+mahira	PERSON
+khan	PERSON
+and	O
+barack	PERSON
+obama	PERSON
+met	O
+in	O
+mountain	LOCATION
+view	LOCATION
+
+careem	ORGANIZATION
+is	O
+based	O
+in	O
+karachi	LOCATION
+
+arfa	PERSON
+karim	PERSON
+met	O
+the	O
+team	O
+of	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+yesterday	O
+shahid	PERSON
+afridi	PERSON
+arrived	O
+in	O
+faisalabad	LOCATION
+
+the	O
+weather	O
+in	O
+istanbul	LOCATION
+is	O
+pleasant	O
+today	O
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+called	O
+satya	PERSON
+nadella	PERSON
+from	O
+gilgit	LOCATION
+
+lionel	PERSON
+messi	PERSON
+met	O
+the	O
+team	O
+of	O
+careem	ORGANIZATION
+
+ali	PERSON
+zafar	PERSON
+lives	O
+in	O
+dubai	LOCATION
+
+malala	PERSON
+yousafzai	PERSON
+was	O
+born	O
+in	O
+riyadh	LOCATION
+
+arfa	PERSON
+karim	PERSON
+moved	O
+from	O
+murree	LOCATION
+to	O
+gilgit	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+called	O
+arfa	PERSON
+karim	PERSON
+from	O
+faisalabad	LOCATION
+
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+is	O
+based	O
+in	O
+karachi	LOCATION
+
+nust	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+swat	LOCATION
+
+world	ORGANIZATION
+bank	ORGANIZATION
+hired	O
+angela	PERSON
+merkel	PERSON
+in	O
+tokyo	LOCATION
+
+hina	PERSON
+rabbani	PERSON
+and	O
+atif	PERSON
+aslam	PERSON
+met	O
+in	O
+istanbul	LOCATION
+
+many	O
+people	O
+from	O
+lahore	LOCATION
+work	O
+for	O
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+
+habib	ORGANIZATION
+bank	ORGANIZATION
+hired	O
+ayesha	PERSON
+omar	PERSON
+in	O
+hyderabad	LOCATION
+
+nestle	ORGANIZATION
+hired	O
+arfa	PERSON
+karim	PERSON
+in	O
+dubai	LOCATION
+
+atif	PERSON
+aslam	PERSON
+joined	O
+meta	ORGANIZATION
+in	O
+march	O
+
+allama	PERSON
+iqbal	PERSON
+met	O
+the	O
+team	O
+of	O
+comsats	ORGANIZATION
+
+arfa	PERSON
+karim	PERSON
+gave	O
+a	O
+speech	O
+in	O
+skardu	LOCATION
+
+atif	PERSON
+aslam	PERSON
+travelled	O
+to	O
+istanbul	LOCATION
+with	O
+satya	PERSON
+nadella	PERSON
+
+netflix	ORGANIZATION
+is	O
+based	O
+in	O
+murree	LOCATION
+
+many	O
+people	O
+from	O
+riyadh	LOCATION
+work	O
+for	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+
+the	O
+weather	O
+in	O
+swat	LOCATION
+is	O
+pleasant	O
+today	O
+
+javed	PERSON
+iqbal	PERSON
+lives	O
+in	O
+hyderabad	LOCATION
+
+elon	PERSON
+musk	PERSON
+works	O
+at	O
+united	ORGANIZATION
+nations	ORGANIZATION
+
+nestle	ORGANIZATION
+is	O
+based	O
+in	O
+hawaii	LOCATION
+
+angela	PERSON
+merkel	PERSON
+visited	O
+tokyo	LOCATION
+last	O
+year	O
+
+netflix	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+jazz	ORGANIZATION
+
+ali	PERSON
+zafar	PERSON
+travelled	O
+to	O
+berlin	LOCATION
+with	O
+satya	PERSON
+nadella	PERSON
+
+ahmed	PERSON
+ali	PERSON
+works	O
+at	O
+united	ORGANIZATION
+nations	ORGANIZATION
+
+ali	PERSON
+zafar	PERSON
+moved	O
+from	O
+gwadar	LOCATION
+to	O
+sialkot	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+meta	ORGANIZATION
+
+barack	PERSON
+obama	PERSON
+works	O
+at	O
+punjab	ORGANIZATION
+university	ORGANIZATION
+
+the	O
+head	O
+office	O
+of	O
+careem	ORGANIZATION
+is	O
+in	O
+skardu	LOCATION
+
+angela	PERSON
+merkel	PERSON
+travelled	O
+to	O
+karachi	LOCATION
+with	O
+elon	PERSON
+musk	PERSON
+
+the	O
+weather	O
+in	O
+mountain	LOCATION
+view	LOCATION
+is	O
+pleasant	O
+today	O
+
+nusrat	PERSON
+fateh	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+nust	ORGANIZATION
+
+elon	PERSON
+musk	PERSON
+visited	O
+london	LOCATION
+last	O
+year	O
+
+ahmed	PERSON
+ali	PERSON
+lives	O
+in	O
+tokyo	LOCATION
+
+atif	PERSON
+aslam	PERSON
+and	O
+nusrat	PERSON
+fateh	PERSON
+met	O
+in	O
+istanbul	LOCATION
+
+ali	PERSON
+zafar	PERSON
+and	O
+angela	PERSON
+merkel	PERSON
+met	O
+in	O
+sialkot	LOCATION
+
+comsats	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+samsung	ORGANIZATION
+
+allama	PERSON
+iqbal	PERSON
+travelled	O
+to	O
+berlin	LOCATION
+with	O
+jack	PERSON
+ma	PERSON
+
+sundar	PERSON
+pichai	PERSON
+said	O
+that	O
+google	ORGANIZATION
+will	O
+grow	O
+
+arfa	PERSON
+karim	PERSON
+gave	O
+a	O
+speech	O
+in	O
+murree	LOCATION
+
+punjab	ORGANIZATION
+university	ORGANIZATION
+is	O
+based	O
+in	O
+riyadh	LOCATION
+
+nusrat	PERSON
+fateh	PERSON
+moved	O
+from	O
+riyadh	LOCATION
+to	O
+hunza	LOCATION
+
+yesterday	O
+hina	PERSON
+rabbani	PERSON
+arrived	O
+in	O
+istanbul	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+works	O
+at	O
+punjab	ORGANIZATION
+university	ORGANIZATION
+
+lums	ORGANIZATION
+is	O
+based	O
+in	O
+lahore	LOCATION
+
+shahid	PERSON
+afridi	PERSON
+and	O
+hina	PERSON
+rabbani	PERSON
+met	O
+in	O
+hawaii	LOCATION
+
+the	O
+head	O
+office	O
+of	O
+samsung	ORGANIZATION
+is	O
+in	O
+gwadar	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+and	O
+ahmed	PERSON
+ali	PERSON
+met	O
+in	O
+toronto	LOCATION
+
+ayesha	PERSON
+omar	PERSON
+lives	O
+in	O
+toronto	LOCATION
+
+systems	ORGANIZATION
+limited	ORGANIZATION
+is	O
+based	O
+in	O
+hyderabad	LOCATION
+
+punjab	ORGANIZATION
+university	ORGANIZATION
+announced	O
+profits	O
+in	O
+faisalabad	LOCATION
+
+satya	PERSON
+nadella	PERSON
+works	O
+at	O
+careem	ORGANIZATION
+
+amazon	ORGANIZATION
+hired	O
+nusrat	PERSON
+fateh	PERSON
+in	O
+sialkot	LOCATION
+
+angela	PERSON
+merkel	PERSON
+travelled	O
+to	O
+faisalabad	LOCATION
+with	O
+ali	PERSON
+zafar	PERSON
+
+barack	PERSON
+obama	PERSON
+studied	O
+at	O
+google	ORGANIZATION
+
+many	O
+people	O
+from	O
+gwadar	LOCATION
+work	O
+for	O
+netflix	ORGANIZATION
+
+systems	ORGANIZATION
+limited	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+apple	ORGANIZATION
+
+javed	PERSON
+iqbal	PERSON
+gave	O
+a	O
+speech	O
+in	O
+istanbul	LOCATION
+
+hina	PERSON
+rabbani	PERSON
+moved	O
+from	O
+sialkot	LOCATION
+to	O
+hunza	LOCATION
+
+shahid	PERSON
+afridi	PERSON
+lives	O
+in	O
+gwadar	LOCATION
+
+the	O
+weather	O
+in	O
+riyadh	LOCATION
+is	O
+pleasant	O
+today	O
+
+hina	PERSON
+rabbani	PERSON
+studied	O
+at	O
+samsung	ORGANIZATION
+
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+is	O
+based	O
+in	O
+istanbul	LOCATION
+
+malala	PERSON
+yousafzai	PERSON
+joined	O
+comsats	ORGANIZATION
+in	O
+march	O
+
+javed	PERSON
+iqbal	PERSON
+said	O
+that	O
+nust	ORGANIZATION
+will	O
+grow	O
+
+students	O
+from	O
+pia	ORGANIZATION
+visited	O
+mountain	LOCATION
+view	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+said	O
+that	O
+nestle	ORGANIZATION
+will	O
+grow	O
+
+the	O
+head	O
+office	O
+of	O
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+is	O
+in	O
+skardu	LOCATION
+
+malala	PERSON
+yousafzai	PERSON
+travelled	O
+to	O
+hawaii	LOCATION
+with	O
+shahid	PERSON
+afridi	PERSON
+
+nusrat	PERSON
+fateh	PERSON
+said	O
+that	O
+nust	ORGANIZATION
+will	O
+grow	O
+
+the	O
+weather	O
+in	O
+murree	LOCATION
+is	O
+pleasant	O
+today	O
+
+jack	PERSON
+ma	PERSON
+visited	O
+gilgit	LOCATION
+last	O
+year	O
+
+angela	PERSON
+merkel	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+comsats	ORGANIZATION
+
+shahid	PERSON
+afridi	PERSON
+visited	O
+faisalabad	LOCATION
+last	O
+year	O
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+called	O
+nusrat	PERSON
+fateh	PERSON
+from	O
+murree	LOCATION
+
+the	O
+weather	O
+in	O
+skardu	LOCATION
+is	O
+pleasant	O
+today	O
+
+tesla	ORGANIZATION
+announced	O
+profits	O
+in	O
+dubai	LOCATION
+
+angela	PERSON
+merkel	PERSON
+and	O
+hina	PERSON
+rabbani	PERSON
+met	O
+in	O
+skardu	LOCATION
+
+careem	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+lives	O
+in	O
+gilgit	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+the	O
+weather	O
+in	O
+hyderabad	LOCATION
+is	O
+pleasant	O
+today	O
+
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+is	O
+based	O
+in	O
+istanbul	LOCATION
+
+barack	PERSON
+obama	PERSON
+moved	O
+from	O
+toronto	LOCATION
+to	O
+swat	LOCATION
+
+yesterday	O
+elon	PERSON
+musk	PERSON
+arrived	O
+in	O
+lahore	LOCATION
+
+ayesha	PERSON
+omar	PERSON
+works	O
+at	O
+punjab	ORGANIZATION
+university	ORGANIZATION
+
+ayesha	PERSON
+omar	PERSON
+joined	O
+netflix	ORGANIZATION
+in	O
+march	O
+
+malala	PERSON
+yousafzai	PERSON
+visited	O
+sialkot	LOCATION
+last	O
+year	O
+
+yesterday	O
+satya	PERSON
+nadella	PERSON
+arrived	O
+in	O
+hyderabad	LOCATION
+
+satya	PERSON
+nadella	PERSON
+visited	O
+hyderabad	LOCATION
+last	O
+year	O
+
+satya	PERSON
+nadella	PERSON
+visited	O
+riyadh	LOCATION
+last	O
+year	O
+
+many	O
+people	O
+from	O
+hawaii	LOCATION
+work	O
+for	O
+jazz	ORGANIZATION
+
+satya	PERSON
+nadella	PERSON
+joined	O
+google	ORGANIZATION
+in	O
+march	O
+
+arfa	PERSON
+karim	PERSON
+travelled	O
+to	O
+karachi	LOCATION
+with	O
+javed	PERSON
+iqbal	PERSON
+
+students	O
+from	O
+lums	ORGANIZATION
+visited	O
+skardu	LOCATION
+
+students	O
+from	O
+google	ORGANIZATION
+visited	O
+gilgit	LOCATION
+
+students	O
+from	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+visited	O
+hawaii	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+studied	O
+at	O
+lums	ORGANIZATION
+
+malala	PERSON
+yousafzai	PERSON
+said	O
+that	O
+careem	ORGANIZATION
+will	O
+grow	O
+
+elon	PERSON
+musk	PERSON
+was	O
+born	O
+in	O
+skardu	LOCATION
+
+many	O
+people	O
+from	O
+hawaii	LOCATION
+work	O
+for	O
+netflix	ORGANIZATION
+
+students	O
+from	O
+google	ORGANIZATION
+visited	O
+faisalabad	LOCATION
+
+malala	PERSON
+yousafzai	PERSON
+studied	O
+at	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+
+the	O
+head	O
+office	O
+of	O
+meta	ORGANIZATION
+is	O
+in	O
+istanbul	LOCATION
+
+students	O
+from	O
+apple	ORGANIZATION
+visited	O
+riyadh	LOCATION
+
+elon	PERSON
+musk	PERSON
+was	O
+born	O
+in	O
+gilgit	LOCATION
+
+allama	PERSON
+iqbal	PERSON
+gave	O
+a	O
+speech	O
+in	O
+dubai	LOCATION
+
+amazon	ORGANIZATION
+hired	O
+arfa	PERSON
+karim	PERSON
+in	O
+gwadar	LOCATION
+
+yesterday	O
+javed	PERSON
+iqbal	PERSON
+arrived	O
+in	O
+skardu	LOCATION
+
+ali	PERSON
+zafar	PERSON
+met	O
+the	O
+team	O
+of	O
+netflix	ORGANIZATION
+
+nestle	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+riyadh	LOCATION
+
+sundar	PERSON
+pichai	PERSON
+and	O
+arfa	PERSON
+karim	PERSON
+met	O
+in	O
+toronto	LOCATION
+
+sundar	PERSON
+pichai	PERSON
+studied	O
+at	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+
+world	ORGANIZATION
+bank	ORGANIZATION
+hired	O
+satya	PERSON
+nadella	PERSON
+in	O
+mountain	LOCATION
+view	LOCATION
+
+nusrat	PERSON
+fateh	PERSON
+and	O
+barack	PERSON
+obama	PERSON
+met	O
+in	O
+hunza	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+works	O
+at	O
+nust	ORGANIZATION
+
+hina	PERSON
+rabbani	PERSON
+joined	O
+amazon	ORGANIZATION
+in	O
+march	O
+
+malala	PERSON
+yousafzai	PERSON
+joined	O
+systems	ORGANIZATION
+limited	ORGANIZATION
+in	O
+march	O
+
+hina	PERSON
+rabbani	PERSON
+joined	O
+world	ORGANIZATION
+bank	ORGANIZATION
+in	O
+march	O
+
+sundar	PERSON
+pichai	PERSON
+works	O
+at	O
+jazz	ORGANIZATION
+
+the	O
+weather	O
+in	O
+gilgit	LOCATION
+is	O
+pleasant	O
+today	O
+
+the	O
+weather	O
+in	O
+toronto	LOCATION
+is	O
+pleasant	O
+today	O
+
+nestle	ORGANIZATION
+is	O
+based	O
+in	O
+sialkot	LOCATION
+
+satya	PERSON
+nadella	PERSON
+was	O
+born	O
+in	O
+murree	LOCATION
+
+the	O
+head	O
+office	O
+of	O
+careem	ORGANIZATION
+is	O
+in	O
+gilgit	LOCATION
+
+comsats	ORGANIZATION
+hired	O
+javed	PERSON
+iqbal	PERSON
+in	O
+gwadar	LOCATION
+
+mahira	PERSON
+khan	PERSON
+visited	O
+skardu	LOCATION
+last	O
+year	O
+
+nusrat	PERSON
+fateh	PERSON
+met	O
+the	O
+team	O
+of	O
+nust	ORGANIZATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+called	O
+angela	PERSON
+merkel	PERSON
+from	O
+gwadar	LOCATION
+
+satya	PERSON
+nadella	PERSON
+joined	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+in	O
+march	O
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+studied	O
+at	O
+samsung	ORGANIZATION
+
+nust	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+the	O
+head	O
+office	O
+of	O
+lums	ORGANIZATION
+is	O
+in	O
+istanbul	LOCATION
+
+hina	PERSON
+rabbani	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+google	ORGANIZATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+called	O
+nusrat	PERSON
+fateh	PERSON
+from	O
+london	LOCATION
+
+elon	PERSON
+musk	PERSON
+was	O
+born	O
+in	O
+dubai	LOCATION
+
+hina	PERSON
+rabbani	PERSON
+visited	O
+tokyo	LOCATION
+last	O
+year	O
+
+malala	PERSON
+yousafzai	PERSON
+said	O
+that	O
+pia	ORGANIZATION
+will	O
+grow	O
+
+allama	PERSON
+iqbal	PERSON
+called	O
+javed	PERSON
+iqbal	PERSON
+from	O
+istanbul	LOCATION
+
+jack	PERSON
+ma	PERSON
+studied	O
+at	O
+nestle	ORGANIZATION
+
+barack	PERSON
+obama	PERSON
+moved	O
+from	O
+skardu	LOCATION
+to	O
+karachi	LOCATION
+
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+announced	O
+profits	O
+in	O
+hawaii	LOCATION
+
+angela	PERSON
+merkel	PERSON
+moved	O
+from	O
+toronto	LOCATION
+to	O
+swat	LOCATION
+
+angela	PERSON
+merkel	PERSON
+called	O
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+from	O
+skardu	LOCATION
+
+many	O
+people	O
+from	O
+karachi	LOCATION
+work	O
+for	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+careem	ORGANIZATION
+hired	O
+nusrat	PERSON
+fateh	PERSON
+in	O
+hyderabad	LOCATION
+
+lums	ORGANIZATION
+is	O
+based	O
+in	O
+karachi	LOCATION
+
+amazon	ORGANIZATION
+hired	O
+arfa	PERSON
+karim	PERSON
+in	O
+skardu	LOCATION
+
+united	ORGANIZATION
+nations	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+
+satya	PERSON
+nadella	PERSON
+works	O
+at	O
+netflix	ORGANIZATION
+
+punjab	ORGANIZATION
+university	ORGANIZATION
+hired	O
+malala	PERSON
+yousafzai	PERSON
+in	O
+swat	LOCATION
+
+careem	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+amazon	ORGANIZATION
+
+satya	PERSON
+nadella	PERSON
+visited	O
+tokyo	LOCATION
+last	O
+year	O
+
+mahira	PERSON
+khan	PERSON
+lives	O
+in	O
+dubai	LOCATION
+
+the	O
+head	O
+office	O
+of	O
+world	ORGANIZATION
+bank	ORGANIZATION
+is	O
+in	O
+swat	LOCATION
+
+the	O
+weather	O
+in	O
+riyadh	LOCATION
+is	O
+pleasant	O
+today	O
+
+meta	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+skardu	LOCATION
+
+angela	PERSON
+merkel	PERSON
+lives	O
+in	O
+swat	LOCATION
+
+the	O
+head	O
+office	O
+of	O
+nust	ORGANIZATION
+is	O
+in	O
+tokyo	LOCATION
+
+netflix	ORGANIZATION
+announced	O
+profits	O
+in	O
+gilgit	LOCATION
+
+the	O
+weather	O
+in	O
+istanbul	LOCATION
+is	O
+pleasant	O
+today	O
+
+many	O
+people	O
+from	O
+sialkot	LOCATION
+work	O
+for	O
+careem	ORGANIZATION
+
+allama	PERSON
+iqbal	PERSON
+travelled	O
+to	O
+toronto	LOCATION
+with	O
+arfa	PERSON
+karim	PERSON
+
+shahid	PERSON
+afridi	PERSON
+travelled	O
+to	O
+london	LOCATION
+with	O
+hina	PERSON
+rabbani	PERSON
+
+allama	PERSON
+iqbal	PERSON
+and	O
+shahid	PERSON
+afridi	PERSON
+met	O
+in	O
+faisalabad	LOCATION
+
+barack	PERSON
+obama	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+angela	PERSON
+merkel	PERSON
+travelled	O
+to	O
+hawaii	LOCATION
+with	O
+ayesha	PERSON
+omar	PERSON
+
+javed	PERSON
+iqbal	PERSON
+works	O
+at	O
+nestle	ORGANIZATION
+
+ahmed	PERSON
+ali	PERSON
+was	O
+born	O
+in	O
+mountain	LOCATION
+view	LOCATION
+
+nusrat	PERSON
+fateh	PERSON
+visited	O
+hawaii	LOCATION
+last	O
+year	O
+
+hina	PERSON
+rabbani	PERSON
+moved	O
+from	O
+lahore	LOCATION
+to	O
+riyadh	LOCATION
+
+yesterday	O
+hina	PERSON
+rabbani	PERSON
+arrived	O
+in	O
+berlin	LOCATION
+
+satya	PERSON
+nadella	PERSON
+visited	O
+london	LOCATION
+last	O
+year	O
+
+arfa	PERSON
+karim	PERSON
+called	O
+angela	PERSON
+merkel	PERSON
+from	O
+gwadar	LOCATION
+
+satya	PERSON
+nadella	PERSON
+gave	O
+a	O
+speech	O
+in	O
+sialkot	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+and	O
+malala	PERSON
+yousafzai	PERSON
+met	O
+in	O
+toronto	LOCATION
+
+malala	PERSON
+yousafzai	PERSON
+gave	O
+a	O
+speech	O
+in	O
+berlin	LOCATION
+
+jazz	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+gilgit	LOCATION
+
+satya	PERSON
+nadella	PERSON
+lives	O
+in	O
+istanbul	LOCATION
+
+sundar	PERSON
+pichai	PERSON
+lives	O
+in	O
+berlin	LOCATION
+
+the	O
+head	O
+office	O
+of	O
+careem	ORGANIZATION
+is	O
+in	O
+swat	LOCATION
+
+shahid	PERSON
+afridi	PERSON
+called	O
+angela	PERSON
+merkel	PERSON
+from	O
+mountain	LOCATION
+view	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+studied	O
+at	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+
+students	O
+from	O
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+visited	O
+gwadar	LOCATION
+
+nusrat	PERSON
+fateh	PERSON
+studied	O
+at	O
+netflix	ORGANIZATION
+
+javed	PERSON
+iqbal	PERSON
+said	O
+that	O
+punjab	ORGANIZATION
+university	ORGANIZATION
+will	O
+grow	O
+
+world	ORGANIZATION
+bank	ORGANIZATION
+hired	O
+satya	PERSON
+nadella	PERSON
+in	O
+london	LOCATION
+
+punjab	ORGANIZATION
+university	ORGANIZATION
+is	O
+based	O
+in	O
+tokyo	LOCATION
+
+many	O
+people	O
+from	O
+sialkot	LOCATION
+work	O
+for	O
+systems	ORGANIZATION
+limited	ORGANIZATION
+
+the	O
+head	O
+office	O
+of	O
+comsats	ORGANIZATION
+is	O
+in	O
+karachi	LOCATION
+
+allama	PERSON
+iqbal	PERSON
+called	O
+elon	PERSON
+musk	PERSON
+from	O
+murree	LOCATION
+
+shahid	PERSON
+afridi	PERSON
+moved	O
+from	O
+mountain	LOCATION
+view	LOCATION
+to	O
+mountain	LOCATION
+view	LOCATION
+
+world	ORGANIZATION
+bank	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+hawaii	LOCATION
+
+google	ORGANIZATION
+hired	O
+malala	PERSON
+yousafzai	PERSON
+in	O
+hyderabad	LOCATION
+
+sundar	PERSON
+pichai	PERSON
+joined	O
+tesla	ORGANIZATION
+in	O
+march	O
+
+jack	PERSON
+ma	PERSON
+lives	O
+in	O
+lahore	LOCATION
+
+the	O
+head	O
+office	O
+of	O
+careem	ORGANIZATION
+is	O
+in	O
+murree	LOCATION
+
+atif	PERSON
+aslam	PERSON
+said	O
+that	O
+tesla	ORGANIZATION
+will	O
+grow	O
+
+arfa	PERSON
+karim	PERSON
+works	O
+at	O
+samsung	ORGANIZATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+met	O
+the	O
+team	O
+of	O
+samsung	ORGANIZATION
+
+barack	PERSON
+obama	PERSON
+moved	O
+from	O
+toronto	LOCATION
+to	O
+mountain	LOCATION
+view	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+lums	ORGANIZATION
+
+ayesha	PERSON
+omar	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+elon	PERSON
+musk	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+apple	ORGANIZATION
+
+netflix	ORGANIZATION
+announced	O
+profits	O
+in	O
+dubai	LOCATION
+
+nestle	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+apple	ORGANIZATION
+
+ahmed	PERSON
+ali	PERSON
+travelled	O
+to	O
+lahore	LOCATION
+with	O
+shahid	PERSON
+afridi	PERSON
+
+amazon	ORGANIZATION
+hired	O
+javed	PERSON
+iqbal	PERSON
+in	O
+hawaii	LOCATION
+
+the	O
+head	O
+office	O
+of	O
+comsats	ORGANIZATION
+is	O
+in	O
+london	LOCATION
+
+pia	ORGANIZATION
+is	O
+based	O
+in	O
+istanbul	LOCATION
+
+the	O
+head	O
+office	O
+of	O
+jazz	ORGANIZATION
+is	O
+in	O
+skardu	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+works	O
+at	O
+united	ORGANIZATION
+nations	ORGANIZATION
+
+malala	PERSON
+yousafzai	PERSON
+visited	O
+sialkot	LOCATION
+last	O
+year	O
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+tesla	ORGANIZATION
+
+satya	PERSON
+nadella	PERSON
+works	O
+at	O
+amazon	ORGANIZATION
+
+shahid	PERSON
+afridi	PERSON
+lives	O
+in	O
+gwadar	LOCATION
+
+allama	PERSON
+iqbal	PERSON
+studied	O
+at	O
+united	ORGANIZATION
+nations	ORGANIZATION
+
+mahira	PERSON
+khan	PERSON
+and	O
+ahmed	PERSON
+ali	PERSON
+met	O
+in	O
+murree	LOCATION
+
+atif	PERSON
+aslam	PERSON
+joined	O
+amazon	ORGANIZATION
+in	O
+march	O
+
+tesla	ORGANIZATION
+hired	O
+jack	PERSON
+ma	PERSON
+in	O
+berlin	LOCATION
+
+hina	PERSON
+rabbani	PERSON
+called	O
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+from	O
+toronto	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+said	O
+that	O
+amazon	ORGANIZATION
+will	O
+grow	O
+
+the	O
+weather	O
+in	O
+karachi	LOCATION
+is	O
+pleasant	O
+today	O
+
+sundar	PERSON
+pichai	PERSON
+moved	O
+from	O
+hawaii	LOCATION
+to	O
+skardu	LOCATION
+
+atif	PERSON
+aslam	PERSON
+said	O
+that	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+will	O
+grow	O
+
+many	O
+people	O
+from	O
+sialkot	LOCATION
+work	O
+for	O
+united	ORGANIZATION
+nations	ORGANIZATION
+
+hina	PERSON
+rabbani	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+google	ORGANIZATION
+
+many	O
+people	O
+from	O
+tokyo	LOCATION
+work	O
+for	O
+punjab	ORGANIZATION
+university	ORGANIZATION
+
+shahid	PERSON
+afridi	PERSON
+joined	O
+meta	ORGANIZATION
+in	O
+march	O
+
+mahira	PERSON
+khan	PERSON
+lives	O
+in	O
+skardu	LOCATION
+
+many	O
+people	O
+from	O
+swat	LOCATION
+work	O
+for	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+jack	PERSON
+ma	PERSON
+studied	O
+at	O
+netflix	ORGANIZATION
+
+sundar	PERSON
+pichai	PERSON
+studied	O
+at	O
+lums	ORGANIZATION
+
+netflix	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+samsung	ORGANIZATION
+
+ahmed	PERSON
+ali	PERSON
+studied	O
+at	O
+comsats	ORGANIZATION
+
+systems	ORGANIZATION
+limited	ORGANIZATION
+hired	O
+lionel	PERSON
+messi	PERSON
+in	O
+riyadh	LOCATION
+
+jack	PERSON
+ma	PERSON
+was	O
+born	O
+in	O
+toronto	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+gave	O
+a	O
+speech	O
+in	O
+swat	LOCATION
+
+the	O
+weather	O
+in	O
+hawaii	LOCATION
+is	O
+pleasant	O
+today	O
+
+angela	PERSON
+merkel	PERSON
+and	O
+malala	PERSON
+yousafzai	PERSON
+met	O
+in	O
+gwadar	LOCATION
+
+lums	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+nust	ORGANIZATION
+
+allama	PERSON
+iqbal	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+systems	ORGANIZATION
+limited	ORGANIZATION
+
+elon	PERSON
+musk	PERSON
+called	O
+sundar	PERSON
+pichai	PERSON
+from	O
+riyadh	LOCATION
+
+angela	PERSON
+merkel	PERSON
+studied	O
+at	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+ali	PERSON
+zafar	PERSON
+said	O
+that	O
+nust	ORGANIZATION
+will	O
+grow	O
+
+the	O
+weather	O
+in	O
+istanbul	LOCATION
+is	O
+pleasant	O
+today	O
+
+nusrat	PERSON
+fateh	PERSON
+visited	O
+hawaii	LOCATION
+last	O
+year	O
+
+tesla	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+travelled	O
+to	O
+dubai	LOCATION
+with	O
+barack	PERSON
+obama	PERSON
+
+jack	PERSON
+ma	PERSON
+studied	O
+at	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+
+comsats	ORGANIZATION
+announced	O
+profits	O
+in	O
+istanbul	LOCATION
+
+arfa	PERSON
+karim	PERSON
+met	O
+the	O
+team	O
+of	O
+lums	ORGANIZATION
+
+malala	PERSON
+yousafzai	PERSON
+moved	O
+from	O
+faisalabad	LOCATION
+to	O
+hunza	LOCATION
+
+elon	PERSON
+musk	PERSON
+called	O
+arfa	PERSON
+karim	PERSON
+from	O
+dubai	LOCATION
+
+shahid	PERSON
+afridi	PERSON
+lives	O
+in	O
+berlin	LOCATION
+
+samsung	ORGANIZATION
+is	O
+based	O
+in	O
+lahore	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+gave	O
+a	O
+speech	O
+in	O
+lahore	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+moved	O
+from	O
+gwadar	LOCATION
+to	O
+dubai	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+was	O
+born	O
+in	O
+swat	LOCATION
+
+shahid	PERSON
+afridi	PERSON
+met	O
+the	O
+team	O
+of	O
+nust	ORGANIZATION
+
+students	O
+from	O
+google	ORGANIZATION
+visited	O
+istanbul	LOCATION
+
+the	O
+weather	O
+in	O
+mountain	LOCATION
+view	LOCATION
+is	O
+pleasant	O
+today	O
+
+sundar	PERSON
+pichai	PERSON
+was	O
+born	O
+in	O
+mountain	LOCATION
+view	LOCATION
+
+sundar	PERSON
+pichai	PERSON
+was	O
+born	O
+in	O
+murree	LOCATION
+
+shahid	PERSON
+afridi	PERSON
+works	O
+at	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+pia	ORGANIZATION
+announced	O
+profits	O
+in	O
+riyadh	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+pia	ORGANIZATION
+
+ahmed	PERSON
+ali	PERSON
+and	O
+hina	PERSON
+rabbani	PERSON
+met	O
+in	O
+gwadar	LOCATION
+
+the	O
+weather	O
+in	O
+murree	LOCATION
+is	O
+pleasant	O
+today	O
+
+many	O
+people	O
+from	O
+sialkot	LOCATION
+work	O
+for	O
+nestle	ORGANIZATION
+
+satya	PERSON
+nadella	PERSON
+was	O
+born	O
+in	O
+karachi	LOCATION
+
+jack	PERSON
+ma	PERSON
+met	O
+the	O
+team	O
+of	O
+jazz	ORGANIZATION
+
+systems	ORGANIZATION
+limited	ORGANIZATION
+is	O
+based	O
+in	O
+skardu	LOCATION
+
+angela	PERSON
+merkel	PERSON
+joined	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+in	O
+march	O
+
+ayesha	PERSON
+omar	PERSON
+was	O
+born	O
+in	O
+riyadh	LOCATION
+
+ayesha	PERSON
+omar	PERSON
+said	O
+that	O
+nust	ORGANIZATION
+will	O
+grow	O
+
+arfa	PERSON
+karim	PERSON
+works	O
+at	O
+united	ORGANIZATION
+nations	ORGANIZATION
+
+united	ORGANIZATION
+nations	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+hawaii	LOCATION
+
+amazon	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+gwadar	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+called	O
+satya	PERSON
+nadella	PERSON
+from	O
+faisalabad	LOCATION
+
+nusrat	PERSON
+fateh	PERSON
+visited	O
+london	LOCATION
+last	O
+year	O
+
+malala	PERSON
+yousafzai	PERSON
+called	O
+nusrat	PERSON
+fateh	PERSON
+from	O
+faisalabad	LOCATION
+
+apple	ORGANIZATION
+is	O
+based	O
+in	O
+murree	LOCATION
+
+many	O
+people	O
+from	O
+hunza	LOCATION
+work	O
+for	O
+google	ORGANIZATION
+
+the	O
+weather	O
+in	O
+mountain	LOCATION
+view	LOCATION
+is	O
+pleasant	O
+today	O
+
+javed	PERSON
+iqbal	PERSON
+travelled	O
+to	O
+gilgit	LOCATION
+with	O
+hina	PERSON
+rabbani	PERSON
+
+nust	ORGANIZATION
+announced	O
+profits	O
+in	O
+london	LOCATION
+
+ayesha	PERSON
+omar	PERSON
+studied	O
+at	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+nestle	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+murree	LOCATION
+
+allama	PERSON
+iqbal	PERSON
+moved	O
+from	O
+hunza	LOCATION
+to	O
+hawaii	LOCATION
+
+punjab	ORGANIZATION
+university	ORGANIZATION
+hired	O
+hina	PERSON
+rabbani	PERSON
+in	O
+tokyo	LOCATION
+
+shahid	PERSON
+afridi	PERSON
+travelled	O
+to	O
+tokyo	LOCATION
+with	O
+ali	PERSON
+zafar	PERSON
+
+mahira	PERSON
+khan	PERSON
+met	O
+the	O
+team	O
+of	O
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+
+the	O
+head	O
+office	O
+of	O
+nestle	ORGANIZATION
+is	O
+in	O
+skardu	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+lives	O
+in	O
+istanbul	LOCATION
+
+google	ORGANIZATION
+is	O
+based	O
+in	O
+karachi	LOCATION
+
+many	O
+people	O
+from	O
+mountain	LOCATION
+view	LOCATION
+work	O
+for	O
+apple	ORGANIZATION
+
+systems	ORGANIZATION
+limited	ORGANIZATION
+announced	O
+profits	O
+in	O
+dubai	LOCATION
+
+careem	ORGANIZATION
+announced	O
+profits	O
+in	O
+toronto	LOCATION
+
+samsung	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+nestle	ORGANIZATION
+
+elon	PERSON
+musk	PERSON
+moved	O
+from	O
+skardu	LOCATION
+to	O
+swat	LOCATION
+
+sundar	PERSON
+pichai	PERSON
+gave	O
+a	O
+speech	O
+in	O
+swat	LOCATION
+
+amazon	ORGANIZATION
+announced	O
+profits	O
+in	O
+gilgit	LOCATION
+
+nust	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+murree	LOCATION
+
+many	O
+people	O
+from	O
+hawaii	LOCATION
+work	O
+for	O
+systems	ORGANIZATION
+limited	ORGANIZATION
+
+systems	ORGANIZATION
+limited	ORGANIZATION
+is	O
+based	O
+in	O
+riyadh	LOCATION
+
+students	O
+from	O
+world	ORGANIZATION
+bank	ORGANIZATION
+visited	O
+dubai	LOCATION
+
+the	O
+weather	O
+in	O
+dubai	LOCATION
+is	O
+pleasant	O
+today	O
+
+allama	PERSON
+iqbal	PERSON
+gave	O
+a	O
+speech	O
+in	O
+hunza	LOCATION
+
+satya	PERSON
+nadella	PERSON
+said	O
+that	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+will	O
+grow	O
+
+malala	PERSON
+yousafzai	PERSON
+was	O
+born	O
+in	O
+swat	LOCATION
+
+jazz	ORGANIZATION
+is	O
+based	O
+in	O
+riyadh	LOCATION
+
+barack	PERSON
+obama	PERSON
+gave	O
+a	O
+speech	O
+in	O
+istanbul	LOCATION
+
+apple	ORGANIZATION
+announced	O
+profits	O
+in	O
+faisalabad	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+is	O
+the	O
+chief	O
+executive	O
+of	O
+amazon	ORGANIZATION
+
+mahira	PERSON
+khan	PERSON
+joined	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+in	O
+march	O
+
+habib	ORGANIZATION
+bank	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+lums	ORGANIZATION
+
+habib	ORGANIZATION
+bank	ORGANIZATION
+announced	O
+profits	O
+in	O
+swat	LOCATION
+
+ayesha	PERSON
+omar	PERSON
+visited	O
+tokyo	LOCATION
+last	O
+year	O
+
+angela	PERSON
+merkel	PERSON
+said	O
+that	O
+pia	ORGANIZATION
+will	O
+grow	O
+
+hina	PERSON
+rabbani	PERSON
+moved	O
+from	O
+dubai	LOCATION
+to	O
+hawaii	LOCATION
+
+# test_new_sentences
+apple	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+karachi	LOCATION
+
+ayesha	PERSON
+omar	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+tokyo	LOCATION
+
+last	O
+week	O
+arfa	PERSON
+karim	PERSON
+left	O
+berlin	LOCATION
+
+we	O
+met	O
+satya	PERSON
+nadella	PERSON
+at	O
+nust	ORGANIZATION
+
+ayesha	PERSON
+omar	PERSON
+went	O
+to	O
+riyadh	LOCATION
+
+we	O
+met	O
+ali	PERSON
+zafar	PERSON
+at	O
+nestle	ORGANIZATION
+
+last	O
+week	O
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+left	O
+mountain	LOCATION
+view	LOCATION
+
+satya	PERSON
+nadella	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+faisalabad	LOCATION
+
+barack	PERSON
+obama	PERSON
+founded	O
+world	ORGANIZATION
+bank	ORGANIZATION
+
+lionel	PERSON
+messi	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+berlin	LOCATION
+
+we	O
+met	O
+ahmed	PERSON
+ali	PERSON
+at	O
+comsats	ORGANIZATION
+
+sundar	PERSON
+pichai	PERSON
+went	O
+to	O
+swat	LOCATION
+
+mahira	PERSON
+khan	PERSON
+founded	O
+habib	ORGANIZATION
+bank	ORGANIZATION
+
+lums	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+swat	LOCATION
+
+united	ORGANIZATION
+nations	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+london	LOCATION
+
+atif	PERSON
+aslam	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+berlin	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+founded	O
+lums	ORGANIZATION
+
+nestle	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+karachi	LOCATION
+
+last	O
+week	O
+satya	PERSON
+nadella	PERSON
+left	O
+gilgit	LOCATION
+
+arfa	PERSON
+karim	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+hyderabad	LOCATION
+
+last	O
+week	O
+barack	PERSON
+obama	PERSON
+left	O
+istanbul	LOCATION
+
+mahira	PERSON
+khan	PERSON
+went	O
+to	O
+berlin	LOCATION
+
+nestle	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+sialkot	LOCATION
+
+we	O
+met	O
+angela	PERSON
+merkel	PERSON
+at	O
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+gilgit	LOCATION
+
+malala	PERSON
+yousafzai	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+swat	LOCATION
+
+we	O
+met	O
+mahira	PERSON
+khan	PERSON
+at	O
+samsung	ORGANIZATION
+
+angela	PERSON
+merkel	PERSON
+went	O
+to	O
+istanbul	LOCATION
+
+malala	PERSON
+yousafzai	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+mountain	LOCATION
+view	LOCATION
+
+ali	PERSON
+zafar	PERSON
+went	O
+to	O
+gilgit	LOCATION
+
+last	O
+week	O
+barack	PERSON
+obama	PERSON
+left	O
+hyderabad	LOCATION
+
+atif	PERSON
+aslam	PERSON
+founded	O
+amazon	ORGANIZATION
+
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+murree	LOCATION
+
+arfa	PERSON
+karim	PERSON
+went	O
+to	O
+hunza	LOCATION
+
+mahira	PERSON
+khan	PERSON
+founded	O
+pia	ORGANIZATION
+
+we	O
+met	O
+malala	PERSON
+yousafzai	PERSON
+at	O
+tesla	ORGANIZATION
+
+angela	PERSON
+merkel	PERSON
+founded	O
+netflix	ORGANIZATION
+
+shahid	PERSON
+afridi	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+gwadar	LOCATION
+
+malala	PERSON
+yousafzai	PERSON
+founded	O
+comsats	ORGANIZATION
+
+we	O
+met	O
+shahid	PERSON
+afridi	PERSON
+at	O
+punjab	ORGANIZATION
+university	ORGANIZATION
+
+jack	PERSON
+ma	PERSON
+went	O
+to	O
+hunza	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+founded	O
+systems	ORGANIZATION
+limited	ORGANIZATION
+
+javed	PERSON
+iqbal	PERSON
+went	O
+to	O
+tokyo	LOCATION
+
+mahira	PERSON
+khan	PERSON
+founded	O
+careem	ORGANIZATION
+
+last	O
+week	O
+arfa	PERSON
+karim	PERSON
+left	O
+karachi	LOCATION
+
+last	O
+week	O
+ayesha	PERSON
+omar	PERSON
+left	O
+london	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+founded	O
+amazon	ORGANIZATION
+
+shahid	PERSON
+afridi	PERSON
+founded	O
+systems	ORGANIZATION
+limited	ORGANIZATION
+
+ayesha	PERSON
+omar	PERSON
+founded	O
+pakistan	ORGANIZATION
+cricket	ORGANIZATION
+board	ORGANIZATION
+
+last	O
+week	O
+javed	PERSON
+iqbal	PERSON
+left	O
+berlin	LOCATION
+
+we	O
+met	O
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+at	O
+tesla	ORGANIZATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+founded	O
+punjab	ORGANIZATION
+university	ORGANIZATION
+
+arfa	PERSON
+karim	PERSON
+founded	O
+nust	ORGANIZATION
+
+amazon	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+mountain	LOCATION
+view	LOCATION
+
+javed	PERSON
+iqbal	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+toronto	LOCATION
+
+last	O
+week	O
+barack	PERSON
+obama	PERSON
+left	O
+hyderabad	LOCATION
+
+satya	PERSON
+nadella	PERSON
+went	O
+to	O
+faisalabad	LOCATION
+
+last	O
+week	O
+ali	PERSON
+zafar	PERSON
+left	O
+london	LOCATION
+
+last	O
+week	O
+angela	PERSON
+merkel	PERSON
+left	O
+toronto	LOCATION
+
+last	O
+week	O
+atif	PERSON
+aslam	PERSON
+left	O
+riyadh	LOCATION
+
+last	O
+week	O
+barack	PERSON
+obama	PERSON
+left	O
+gwadar	LOCATION
+
+we	O
+met	O
+malala	PERSON
+yousafzai	PERSON
+at	O
+google	ORGANIZATION
+
+last	O
+week	O
+nusrat	PERSON
+fateh	PERSON
+left	O
+berlin	LOCATION
+
+satya	PERSON
+nadella	PERSON
+went	O
+to	O
+mountain	LOCATION
+view	LOCATION
+
+we	O
+met	O
+hina	PERSON
+rabbani	PERSON
+at	O
+nestle	ORGANIZATION
+
+nusrat	PERSON
+fateh	PERSON
+went	O
+to	O
+gwadar	LOCATION
+
+last	O
+week	O
+javed	PERSON
+iqbal	PERSON
+left	O
+sialkot	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+went	O
+to	O
+gilgit	LOCATION
+
+nusrat	PERSON
+fateh	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+karachi	LOCATION
+
+we	O
+met	O
+hina	PERSON
+rabbani	PERSON
+at	O
+systems	ORGANIZATION
+limited	ORGANIZATION
+
+pia	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+gwadar	LOCATION
+
+abdul	PERSON
+sattar	PERSON
+edhi	PERSON
+went	O
+to	O
+karachi	LOCATION
+
+angela	PERSON
+merkel	PERSON
+founded	O
+lums	ORGANIZATION
+
+last	O
+week	O
+atif	PERSON
+aslam	PERSON
+left	O
+skardu	LOCATION
+
+ahmed	PERSON
+ali	PERSON
+went	O
+to	O
+hawaii	LOCATION
+
+angela	PERSON
+merkel	PERSON
+founded	O
+tesla	ORGANIZATION
+
+we	O
+met	O
+barack	PERSON
+obama	PERSON
+at	O
+samsung	ORGANIZATION
+
+amazon	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+istanbul	LOCATION
+
+lums	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+mountain	LOCATION
+view	LOCATION
+
+angela	PERSON
+merkel	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+karachi	LOCATION
+
+# test_unseen_entities
+mark	PERSON
+zuckerberg	PERSON
+was	O
+born	O
+in	O
+quetta	LOCATION
+
+last	O
+week	O
+shoaib	PERSON
+akhtar	PERSON
+left	O
+beijing	LOCATION
+
+students	O
+from	O
+unicef	ORGANIZATION
+visited	O
+multan	LOCATION
+
+engro	ORGANIZATION
+is	O
+based	O
+in	O
+paris	LOCATION
+
+the	O
+weather	O
+in	O
+islamabad	LOCATION
+is	O
+pleasant	O
+today	O
+
+telenor	ORGANIZATION
+is	O
+based	O
+in	O
+chicago	LOCATION
+
+taylor	PERSON
+swift	PERSON
+gave	O
+a	O
+speech	O
+in	O
+paris	LOCATION
+
+taylor	PERSON
+swift	PERSON
+called	O
+taylor	PERSON
+swift	PERSON
+from	O
+peshawar	LOCATION
+
+taylor	PERSON
+swift	PERSON
+went	O
+to	O
+new	LOCATION
+york	LOCATION
+
+wasim	PERSON
+akram	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+beijing	LOCATION
+
+sana	PERSON
+mir	PERSON
+was	O
+born	O
+in	O
+chicago	LOCATION
+
+unilever	ORGANIZATION
+is	O
+based	O
+in	O
+new	LOCATION
+york	LOCATION
+
+the	O
+weather	O
+in	O
+islamabad	LOCATION
+is	O
+pleasant	O
+today	O
+
+taylor	PERSON
+swift	PERSON
+gave	O
+a	O
+speech	O
+in	O
+new	LOCATION
+york	LOCATION
+
+students	O
+from	O
+unilever	ORGANIZATION
+visited	O
+peshawar	LOCATION
+
+fatima	PERSON
+jinnah	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+multan	LOCATION
+
+students	O
+from	O
+toyota	ORGANIZATION
+visited	O
+peshawar	LOCATION
+
+wasim	PERSON
+akram	PERSON
+lives	O
+in	O
+rawalpindi	LOCATION
+
+toyota	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+rawalpindi	LOCATION
+
+fast	ORGANIZATION
+university	ORGANIZATION
+announced	O
+profits	O
+in	O
+peshawar	LOCATION
+
+babar	PERSON
+azam	PERSON
+and	O
+babar	PERSON
+azam	PERSON
+met	O
+in	O
+beijing	LOCATION
+
+telenor	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+telenor	ORGANIZATION
+
+unicef	ORGANIZATION
+is	O
+based	O
+in	O
+sydney	LOCATION
+
+taylor	PERSON
+swift	PERSON
+said	O
+that	O
+engro	ORGANIZATION
+will	O
+grow	O
+
+fast	ORGANIZATION
+university	ORGANIZATION
+announced	O
+profits	O
+in	O
+rawalpindi	LOCATION
+
+fatima	PERSON
+jinnah	PERSON
+joined	O
+toyota	ORGANIZATION
+in	O
+march	O
+
+we	O
+met	O
+imran	PERSON
+khan	PERSON
+at	O
+unilever	ORGANIZATION
+
+we	O
+met	O
+taylor	PERSON
+swift	PERSON
+at	O
+microsoft	ORGANIZATION
+
+unilever	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+daraz	ORGANIZATION
+
+shoaib	PERSON
+akhtar	PERSON
+lives	O
+in	O
+peshawar	LOCATION
+
+wasim	PERSON
+akram	PERSON
+joined	O
+microsoft	ORGANIZATION
+in	O
+march	O
+
+fatima	PERSON
+jinnah	PERSON
+visited	O
+chicago	LOCATION
+last	O
+year	O
+
+sana	PERSON
+mir	PERSON
+studied	O
+at	O
+fast	ORGANIZATION
+university	ORGANIZATION
+
+fatima	PERSON
+jinnah	PERSON
+studied	O
+at	O
+unilever	ORGANIZATION
+
+the	O
+weather	O
+in	O
+multan	LOCATION
+is	O
+pleasant	O
+today	O
+
+wasim	PERSON
+akram	PERSON
+lives	O
+in	O
+quetta	LOCATION
+
+last	O
+week	O
+bill	PERSON
+gates	PERSON
+left	O
+islamabad	LOCATION
+
+mark	PERSON
+zuckerberg	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+beijing	LOCATION
+
+babar	PERSON
+azam	PERSON
+met	O
+the	O
+team	O
+of	O
+toyota	ORGANIZATION
+
+sana	PERSON
+mir	PERSON
+said	O
+that	O
+unilever	ORGANIZATION
+will	O
+grow	O
+
+babar	PERSON
+azam	PERSON
+moved	O
+from	O
+sydney	LOCATION
+to	O
+beijing	LOCATION
+
+fast	ORGANIZATION
+university	ORGANIZATION
+has	O
+a	O
+branch	O
+in	O
+quetta	LOCATION
+
+babar	PERSON
+azam	PERSON
+met	O
+the	O
+team	O
+of	O
+engro	ORGANIZATION
+
+fatima	PERSON
+jinnah	PERSON
+called	O
+babar	PERSON
+azam	PERSON
+from	O
+chicago	LOCATION
+
+many	O
+people	O
+from	O
+chicago	LOCATION
+work	O
+for	O
+fast	ORGANIZATION
+university	ORGANIZATION
+
+we	O
+met	O
+shoaib	PERSON
+akhtar	PERSON
+at	O
+edhi	ORGANIZATION
+foundation	ORGANIZATION
+
+sana	PERSON
+mir	PERSON
+said	O
+that	O
+engro	ORGANIZATION
+will	O
+grow	O
+
+microsoft	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+multan	LOCATION
+
+taylor	PERSON
+swift	PERSON
+joined	O
+toyota	ORGANIZATION
+in	O
+march	O
+
+we	O
+met	O
+bill	PERSON
+gates	PERSON
+at	O
+daraz	ORGANIZATION
+
+imran	PERSON
+khan	PERSON
+visited	O
+beijing	LOCATION
+last	O
+year	O
+
+imran	PERSON
+khan	PERSON
+and	O
+sana	PERSON
+mir	PERSON
+met	O
+in	O
+paris	LOCATION
+
+babar	PERSON
+azam	PERSON
+went	O
+to	O
+new	LOCATION
+york	LOCATION
+
+bill	PERSON
+gates	PERSON
+is	O
+a	O
+famous	O
+person	O
+from	O
+peshawar	LOCATION
+
+many	O
+people	O
+from	O
+sydney	LOCATION
+work	O
+for	O
+microsoft	ORGANIZATION
+
+fast	ORGANIZATION
+university	ORGANIZATION
+hired	O
+babar	PERSON
+azam	PERSON
+in	O
+islamabad	LOCATION
+
+fatima	PERSON
+jinnah	PERSON
+met	O
+the	O
+team	O
+of	O
+telenor	ORGANIZATION
+
+fast	ORGANIZATION
+university	ORGANIZATION
+announced	O
+profits	O
+in	O
+islamabad	LOCATION
+
+abdus	PERSON
+salam	PERSON
+lives	O
+in	O
+beijing	LOCATION
+
+taylor	PERSON
+swift	PERSON
+and	O
+shoaib	PERSON
+akhtar	PERSON
+met	O
+in	O
+sydney	LOCATION
+
+students	O
+from	O
+engro	ORGANIZATION
+visited	O
+rawalpindi	LOCATION
+
+wasim	PERSON
+akram	PERSON
+joined	O
+fast	ORGANIZATION
+university	ORGANIZATION
+in	O
+march	O
+
+the	O
+head	O
+office	O
+of	O
+unicef	ORGANIZATION
+is	O
+in	O
+quetta	LOCATION
+
+fatima	PERSON
+jinnah	PERSON
+went	O
+to	O
+paris	LOCATION
+
+many	O
+people	O
+from	O
+paris	LOCATION
+work	O
+for	O
+engro	ORGANIZATION
+
+engro	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+new	LOCATION
+york	LOCATION
+
+unilever	ORGANIZATION
+opened	O
+a	O
+new	O
+office	O
+in	O
+rawalpindi	LOCATION
+
+engro	ORGANIZATION
+signed	O
+a	O
+deal	O
+with	O
+edhi	ORGANIZATION
+foundation	ORGANIZATION
+
+students	O
+from	O
+toyota	ORGANIZATION
+visited	O
+islamabad	LOCATION
+
+imran	PERSON
+khan	PERSON
+called	O
+shoaib	PERSON
+akhtar	PERSON
+from	O
+chicago	LOCATION
+
+bill	PERSON
+gates	PERSON
+went	O
+to	O
+peshawar	LOCATION
+
+mark	PERSON
+zuckerberg	PERSON
+gave	O
+a	O
+speech	O
+in	O
+beijing	LOCATION
+
+taylor	PERSON
+swift	PERSON
+met	O
+the	O
+team	O
+of	O
+fast	ORGANIZATION
+university	ORGANIZATION
+
+many	O
+people	O
+from	O
+paris	LOCATION
+work	O
+for	O
+wapda	ORGANIZATION
+
+fatima	PERSON
+jinnah	PERSON
+studied	O
+at	O
+microsoft	ORGANIZATION
+
+sana	PERSON
+mir	PERSON
+lives	O
+in	O
+paris	LOCATION
+
+fast	ORGANIZATION
+university	ORGANIZATION
+hired	O
+fatima	PERSON
+jinnah	PERSON
+in	O
+quetta	LOCATION
+
+engro	ORGANIZATION
+announced	O
+profits	O
+in	O
+peshawar	LOCATION
+
+wasim	PERSON
+akram	PERSON
+was	O
+born	O
+in	O
+sydney	LOCATION
+
+the	O
+weather	O
+in	O
+paris	LOCATION
+is	O
+pleasant	O
+today	O
+

@@ -1,0 +1,275 @@
+split	english	urdu
+train	Hello, how are you?	ہیلو، آپ کیسے ہیں؟
+train	I am fine, thank you!	میں ٹھیک ہوں، شکریہ!
+train	What is your name?	آپ کا نام کیا ہے؟
+train	I love programming.	مجھے پروگرامنگ پسند ہے۔
+train	My name is Ali.	میرا نام علی ہے۔
+train	Where do you live?	آپ کہاں رہتے ہیں؟
+train	I live in Lahore.	میں لاہور میں رہتا ہوں۔
+train	Good morning.	صبح بخیر۔
+train	Good night.	شب بخیر۔
+train	Thank you very much.	بہت شکریہ۔
+train	What time is it?	کیا وقت ہوا ہے؟
+train	I am a student.	میں طالب علم ہوں۔
+train	He is my brother.	وہ میرا بھائی ہے۔
+train	She is my sister.	وہ میری بہن ہے۔
+train	I am hungry.	مجھے بھوک لگی ہے۔
+train	I am thirsty.	مجھے پیاس لگی ہے۔
+train	Please sit down.	براہ کرم بیٹھ جائیں۔
+train	Come here.	یہاں آؤ۔
+train	How old are you?	آپ کی عمر کیا ہے؟
+train	I do not understand.	مجھے سمجھ نہیں آئی۔
+train	Can you help me?	کیا آپ میری مدد کر سکتے ہیں؟
+train	The weather is nice today.	آج موسم اچھا ہے۔
+train	It is very hot today.	آج بہت گرمی ہے۔
+train	It is raining.	بارش ہو رہی ہے۔
+train	I am going home.	میں گھر جا رہا ہوں۔
+train	See you tomorrow.	کل ملتے ہیں۔
+train	What are you doing?	آپ کیا کر رہے ہیں؟
+train	I am reading a book.	میں کتاب پڑھ رہا ہوں۔
+train	I drink tea every day.	میں روزانہ چائے پیتا ہوں۔
+train	Pakistan is a beautiful country.	پاکستان ایک خوبصورت ملک ہے۔
+train	Karachi is a big city.	کراچی ایک بڑا شہر ہے۔
+train	I speak Urdu.	میں اردو بولتا ہوں۔
+train	Do you speak English?	کیا آپ انگریزی بولتے ہیں؟
+train	I am learning deep learning.	میں ڈیپ لرننگ سیکھ رہا ہوں۔
+train	This is very easy.	یہ بہت آسان ہے۔
+train	This is very difficult.	یہ بہت مشکل ہے۔
+train	I am happy.	میں خوش ہوں۔
+train	I am tired.	میں تھکا ہوا ہوں۔
+train	How much is this?	یہ کتنے کا ہے؟
+train	Open the door.	دروازہ کھولو۔
+train	Close the window.	کھڑکی بند کرو۔
+train	I will call you later.	میں آپ کو بعد میں فون کروں گا۔
+train	My father is a doctor.	میرے والد ڈاکٹر ہیں۔
+train	We are friends.	ہم دوست ہیں۔
+train	I love my country.	مجھے اپنے ملک سے محبت ہے۔
+train	Welcome.	خوش آمدید۔
+train	Goodbye.	خدا حافظ۔
+train	Congratulations!	مبارک ہو!
+train	Excuse me.	معاف کیجیے۔
+train	The food is delicious.	کھانا مزیدار ہے۔
+train	I like cricket.	مجھے کرکٹ پسند ہے۔
+train	What is this?	یہ کیا ہے؟
+train	Who are you?	آپ کون ہیں؟
+train	I go to university every day.	میں روزانہ یونیورسٹی جاتا ہوں۔
+train	The exam is tomorrow.	امتحان کل ہے۔
+train	I have a question.	میرا ایک سوال ہے۔
+train	The class has started.	کلاس شروع ہو گئی ہے۔
+train	Where is the hospital?	ہسپتال کہاں ہے؟
+train	Where is the mosque?	مسجد کہاں ہے؟
+train	I am at home.	میں گھر پر ہوں۔
+train	Please speak slowly.	براہ کرم آہستہ بولیں۔
+train	I am learning Urdu.	میں اردو سیکھ رہا ہوں۔
+train	Water is very important.	پانی بہت ضروری ہے۔
+train	Let us go.	چلو چلیں۔
+train	This is my bag.	یہ میرا بیگ ہے۔
+train	Where is the pillow?	تکیہ کہاں ہے؟
+train	I like this cup.	مجھے یہ کپ پسند ہے۔
+train	The car is very good.	گاڑی بہت اچھی ہے۔
+train	The plate is very good.	پلیٹ بہت اچھی ہے۔
+train	The pen is very big.	قلم بہت بڑا ہے۔
+train	Please give me the fan.	براہ کرم مجھے پنکھا دیں۔
+train	Where is the chair?	کرسی کہاں ہے؟
+train	Please give me the key.	براہ کرم مجھے چابی دیں۔
+train	I need a new bottle.	مجھے نئی بوتل چاہیے۔
+train	This is my laptop.	یہ میرا لیپ ٹاپ ہے۔
+train	The plate is very big.	پلیٹ بہت بڑی ہے۔
+train	Where is the bicycle?	سائیکل کہاں ہے؟
+train	The bag is very good.	بیگ بہت اچھا ہے۔
+train	Please give me the lamp.	براہ کرم مجھے لیمپ دیں۔
+train	I need a new shoe.	مجھے نیا جوتا چاہیے۔
+train	The bed is very good.	بستر بہت اچھا ہے۔
+train	The table is very good.	میز بہت اچھی ہے۔
+train	Where is the pen?	قلم کہاں ہے؟
+train	This is my table.	یہ میری میز ہے۔
+train	Please give me the bed.	براہ کرم مجھے بستر دیں۔
+train	I like this book.	مجھے یہ کتاب پسند ہے۔
+train	The mirror is very big.	آئینہ بہت بڑا ہے۔
+train	I need a new computer.	مجھے نیا کمپیوٹر چاہیے۔
+train	I like this bed.	مجھے یہ بستر پسند ہے۔
+train	The chair is very big.	کرسی بہت بڑی ہے۔
+train	Please give me the shoe.	براہ کرم مجھے جوتا دیں۔
+train	The computer is very good.	کمپیوٹر بہت اچھا ہے۔
+train	This is my room.	یہ میرا کمرہ ہے۔
+train	I need a new room.	مجھے نیا کمرہ چاہیے۔
+train	This is my watch.	یہ میری گھڑی ہے۔
+train	The umbrella is very good.	چھتری بہت اچھی ہے۔
+train	I like this pillow.	مجھے یہ تکیہ پسند ہے۔
+train	Where is the bag?	بیگ کہاں ہے؟
+train	Where is the computer?	کمپیوٹر کہاں ہے؟
+train	The phone is very good.	فون بہت اچھا ہے۔
+train	The car is very big.	گاڑی بہت بڑی ہے۔
+train	Where is the cap?	ٹوپی کہاں ہے؟
+train	Where is the door?	دروازہ کہاں ہے؟
+train	This is my notebook.	یہ میری کاپی ہے۔
+train	Please give me the pillow.	براہ کرم مجھے تکیہ دیں۔
+train	Where is the ball?	گیند کہاں ہے؟
+train	Please give me the door.	براہ کرم مجھے دروازہ دیں۔
+train	Where is the shoe?	جوتا کہاں ہے؟
+train	The pillow is very big.	تکیہ بہت بڑا ہے۔
+train	This is my phone.	یہ میرا فون ہے۔
+train	Where is the car?	گاڑی کہاں ہے؟
+train	Please give me the cup.	براہ کرم مجھے کپ دیں۔
+train	I like this door.	مجھے یہ دروازہ پسند ہے۔
+train	This is my cap.	یہ میری ٹوپی ہے۔
+train	I like this notebook.	مجھے یہ کاپی پسند ہے۔
+train	The window is very good.	کھڑکی بہت اچھی ہے۔
+train	I like this computer.	مجھے یہ کمپیوٹر پسند ہے۔
+train	Where is the shirt?	قمیض کہاں ہے؟
+train	I like this laptop.	مجھے یہ لیپ ٹاپ پسند ہے۔
+train	This is my key.	یہ میری چابی ہے۔
+train	The laptop is very good.	لیپ ٹاپ بہت اچھا ہے۔
+train	This is my lamp.	یہ میرا لیمپ ہے۔
+train	I need a new pillow.	مجھے نیا تکیہ چاہیے۔
+train	Please give me the pen.	براہ کرم مجھے قلم دیں۔
+train	I need a new house.	مجھے نیا گھر چاہیے۔
+train	This is my bed.	یہ میرا بستر ہے۔
+train	The key is very good.	چابی بہت اچھی ہے۔
+train	Please give me the room.	براہ کرم مجھے کمرہ دیں۔
+train	This is my mirror.	یہ میرا آئینہ ہے۔
+train	I need a new lamp.	مجھے نیا لیمپ چاہیے۔
+train	The fan is very good.	پنکھا بہت اچھا ہے۔
+train	I like this shirt.	مجھے یہ قمیض پسند ہے۔
+train	This is my book.	یہ میری کتاب ہے۔
+train	I like this bottle.	مجھے یہ بوتل پسند ہے۔
+train	The cap is very big.	ٹوپی بہت بڑی ہے۔
+train	I need a new door.	مجھے نیا دروازہ چاہیے۔
+train	I like this fan.	مجھے یہ پنکھا پسند ہے۔
+train	This is my umbrella.	یہ میری چھتری ہے۔
+train	I need a new bed.	مجھے نیا بستر چاہیے۔
+train	I need a new bag.	مجھے نیا بیگ چاہیے۔
+train	The bottle is very good.	بوتل بہت اچھی ہے۔
+train	I need a new table.	مجھے نئی میز چاہیے۔
+train	The fan is very big.	پنکھا بہت بڑا ہے۔
+train	The bed is very big.	بستر بہت بڑا ہے۔
+train	Please give me the house.	براہ کرم مجھے گھر دیں۔
+train	Where is the laptop?	لیپ ٹاپ کہاں ہے؟
+train	The pillow is very good.	تکیہ بہت اچھا ہے۔
+train	I like this house.	مجھے یہ گھر پسند ہے۔
+train	The chair is very good.	کرسی بہت اچھی ہے۔
+train	I need a new fan.	مجھے نیا پنکھا چاہیے۔
+train	Where is the key?	چابی کہاں ہے؟
+train	Where is the room?	کمرہ کہاں ہے؟
+train	I need a new book.	مجھے نئی کتاب چاہیے۔
+train	This is my house.	یہ میرا گھر ہے۔
+train	The door is very big.	دروازہ بہت بڑا ہے۔
+train	I need a new plate.	مجھے نئی پلیٹ چاہیے۔
+train	Where is the phone?	فون کہاں ہے؟
+train	Please give me the cap.	براہ کرم مجھے ٹوپی دیں۔
+train	The lamp is very good.	لیمپ بہت اچھا ہے۔
+train	The key is very big.	چابی بہت بڑی ہے۔
+train	This is my cup.	یہ میرا کپ ہے۔
+train	Please give me the plate.	براہ کرم مجھے پلیٹ دیں۔
+train	The cup is very big.	کپ بہت بڑا ہے۔
+train	I like this shoe.	مجھے یہ جوتا پسند ہے۔
+train	The table is very big.	میز بہت بڑی ہے۔
+train	I like this pen.	مجھے یہ قلم پسند ہے۔
+train	I like this plate.	مجھے یہ پلیٹ پسند ہے۔
+train	I need a new bicycle.	مجھے نئی سائیکل چاہیے۔
+train	I like this ball.	مجھے یہ گیند پسند ہے۔
+train	The watch is very big.	گھڑی بہت بڑی ہے۔
+train	This is my pen.	یہ میرا قلم ہے۔
+train	I need a new shirt.	مجھے نئی قمیض چاہیے۔
+train	The ball is very big.	گیند بہت بڑی ہے۔
+train	Where is the bed?	بستر کہاں ہے؟
+train	Please give me the computer.	براہ کرم مجھے کمپیوٹر دیں۔
+train	The notebook is very big.	کاپی بہت بڑی ہے۔
+train	I need a new ball.	مجھے نئی گیند چاہیے۔
+train	Where is the umbrella?	چھتری کہاں ہے؟
+train	I like this cap.	مجھے یہ ٹوپی پسند ہے۔
+train	The notebook is very good.	کاپی بہت اچھی ہے۔
+train	Please give me the laptop.	براہ کرم مجھے لیپ ٹاپ دیں۔
+train	This is my chair.	یہ میری کرسی ہے۔
+train	I need a new pen.	مجھے نیا قلم چاہیے۔
+train	This is my fan.	یہ میرا پنکھا ہے۔
+train	Please give me the window.	براہ کرم مجھے کھڑکی دیں۔
+train	This is my plate.	یہ میری پلیٹ ہے۔
+train	Where is the bottle?	بوتل کہاں ہے؟
+train	I need a new mirror.	مجھے نیا آئینہ چاہیے۔
+train	I need a new car.	مجھے نئی گاڑی چاہیے۔
+train	I need a new window.	مجھے نئی کھڑکی چاہیے۔
+train	Please give me the chair.	براہ کرم مجھے کرسی دیں۔
+train	I like this mirror.	مجھے یہ آئینہ پسند ہے۔
+train	Where is the book?	کتاب کہاں ہے؟
+train	I like this watch.	مجھے یہ گھڑی پسند ہے۔
+train	The cap is very good.	ٹوپی بہت اچھی ہے۔
+train	Where is the mirror?	آئینہ کہاں ہے؟
+train	Where is the house?	گھر کہاں ہے؟
+train	Please give me the umbrella.	براہ کرم مجھے چھتری دیں۔
+train	Where is the lamp?	لیمپ کہاں ہے؟
+train	The window is very big.	کھڑکی بہت بڑی ہے۔
+train	Please give me the bicycle.	براہ کرم مجھے سائیکل دیں۔
+train	The mirror is very good.	آئینہ بہت اچھا ہے۔
+train	The laptop is very big.	لیپ ٹاپ بہت بڑا ہے۔
+train	Please give me the ball.	براہ کرم مجھے گیند دیں۔
+train	This is my pillow.	یہ میرا تکیہ ہے۔
+train	I like this bicycle.	مجھے یہ سائیکل پسند ہے۔
+train	I like this chair.	مجھے یہ کرسی پسند ہے۔
+train	I need a new umbrella.	مجھے نئی چھتری چاہیے۔
+train	The ball is very good.	گیند بہت اچھی ہے۔
+train	The book is very good.	کتاب بہت اچھی ہے۔
+train	The house is very big.	گھر بہت بڑا ہے۔
+train	Please give me the mirror.	براہ کرم مجھے آئینہ دیں۔
+train	Please give me the book.	براہ کرم مجھے کتاب دیں۔
+train	I need a new notebook.	مجھے نئی کاپی چاہیے۔
+train	I like this window.	مجھے یہ کھڑکی پسند ہے۔
+train	Where is the plate?	پلیٹ کہاں ہے؟
+train	Where is the window?	کھڑکی کہاں ہے؟
+train	I need a new laptop.	مجھے نیا لیپ ٹاپ چاہیے۔
+train	This is my door.	یہ میرا دروازہ ہے۔
+train	I like this phone.	مجھے یہ فون پسند ہے۔
+train	The book is very big.	کتاب بہت بڑی ہے۔
+train	Please give me the bottle.	براہ کرم مجھے بوتل دیں۔
+train	I need a new phone.	مجھے نیا فون چاہیے۔
+train	I like this room.	مجھے یہ کمرہ پسند ہے۔
+train	Where is the notebook?	کاپی کہاں ہے؟
+train	The shoe is very big.	جوتا بہت بڑا ہے۔
+train	I need a new cap.	مجھے نئی ٹوپی چاہیے۔
+train	This is my computer.	یہ میرا کمپیوٹر ہے۔
+train	Please give me the bag.	براہ کرم مجھے بیگ دیں۔
+train	This is my window.	یہ میری کھڑکی ہے۔
+train	Please give me the table.	براہ کرم مجھے میز دیں۔
+train	The pen is very good.	قلم بہت اچھا ہے۔
+train	Please give me the car.	براہ کرم مجھے گاڑی دیں۔
+train	I need a new cup.	مجھے نیا کپ چاہیے۔
+train	The umbrella is very big.	چھتری بہت بڑی ہے۔
+train	The bicycle is very good.	سائیکل بہت اچھی ہے۔
+train	Please give me the phone.	براہ کرم مجھے فون دیں۔
+train	Please give me the watch.	براہ کرم مجھے گھڑی دیں۔
+train	I need a new chair.	مجھے نئی کرسی چاہیے۔
+train	Where is the watch?	گھڑی کہاں ہے؟
+train	The cup is very good.	کپ بہت اچھا ہے۔
+train	The shirt is very big.	قمیض بہت بڑی ہے۔
+train	The room is very good.	کمرہ بہت اچھا ہے۔
+test	This is my bicycle.	یہ میری سائیکل ہے۔
+test	The bottle is very big.	بوتل بہت بڑی ہے۔
+test	The watch is very good.	گھڑی بہت اچھی ہے۔
+test	I like this bag.	مجھے یہ بیگ پسند ہے۔
+test	This is my bottle.	یہ میری بوتل ہے۔
+test	The phone is very big.	فون بہت بڑا ہے۔
+test	The bag is very big.	بیگ بہت بڑا ہے۔
+test	I like this key.	مجھے یہ چابی پسند ہے۔
+test	The lamp is very big.	لیمپ بہت بڑا ہے۔
+test	Please give me the notebook.	براہ کرم مجھے کاپی دیں۔
+test	Where is the cup?	کپ کہاں ہے؟
+test	The room is very big.	کمرہ بہت بڑا ہے۔
+test	This is my ball.	یہ میری گیند ہے۔
+test	I like this umbrella.	مجھے یہ چھتری پسند ہے۔
+test	This is my shoe.	یہ میرا جوتا ہے۔
+test	Where is the fan?	پنکھا کہاں ہے؟
+test	The bicycle is very big.	سائیکل بہت بڑی ہے۔
+test	This is my shirt.	یہ میری قمیض ہے۔
+test	I like this lamp.	مجھے یہ لیمپ پسند ہے۔
+test	Please give me the shirt.	براہ کرم مجھے قمیض دیں۔
+test	The shoe is very good.	جوتا بہت اچھا ہے۔
+test	The shirt is very good.	قمیض بہت اچھی ہے۔
+test	I like this car.	مجھے یہ گاڑی پسند ہے۔
+test	This is my car.	یہ میری گاڑی ہے۔
+test	I need a new key.	مجھے نئی چابی چاہیے۔
+test	I like this table.	مجھے یہ میز پسند ہے۔
+test	Where is the table?	میز کہاں ہے؟
+test	The house is very good.	گھر بہت اچھا ہے۔
+test	The computer is very big.	کمپیوٹر بہت بڑا ہے۔
+test	The door is very good.	دروازہ بہت اچھا ہے۔
+test	I need a new watch.	مجھے نئی گھڑی چاہیے۔
